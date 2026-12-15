@@ -1,0 +1,15 @@
+{
+	"appId": "com.bahruz.drive3d",
+	"appName": "BAHRUZ DRIVE 3D",
+	"webDir": "dist",
+	"backgroundColor": "#060a12",
+	"server": {
+		"androidScheme": "https"
+	},
+	"android": {
+		"allowMixedContent": false,
+		"captureInput": true,
+		"webContentsDebuggingEnabled": false,
+		"backgroundColor": "#060a12"
+	}
+}

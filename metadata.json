@@ -1,0 +1,8 @@
+{
+  "name": "BAHRUZ DRIVE 3D",
+  "description": "Playable 3D open-world sports car driving game with realistic steering, nitro boost, daytime sky, collision physics, and racing HUD.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
